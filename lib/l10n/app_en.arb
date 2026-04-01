@@ -1,0 +1,12 @@
+{
+  "appTitle": "Focus Blocker",
+  "settings": "Settings",
+  "language": "Language",
+  "theme": "Theme",
+  "darkTheme": "Dark Theme",
+  "lightTheme": "Light Theme",
+  "systemTheme": "System Theme",
+  "dashboard": "Dashboard",
+  "blocking": "Blocking",
+  "challenges": "Challenges"
+}

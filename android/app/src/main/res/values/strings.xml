@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">This service is used to detect when a blocked app is opened and show the lock screen.</string>
+</resources>
